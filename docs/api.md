@@ -41,7 +41,7 @@ see the [instance](run-an-instance.md#api-key-file-format) documentation!
 ### bearer authentication
 the cobalt server may be configured to issue JWT bearers, which are short-lived
 tokens intended for use by regular users (e.g. after passing a challenge).
-currently, cobalt can issue tokens for successfully solved [turnstile](run-an-instance.md#list-of-all-environment-variables)
+currently, cobalt can issue tokens for successfully solved [turnstile](run-an-instance.md#list-of-environment-variables)
 challenge, if the instance has turnstile configured. the resulting token is passed like so:
 ```
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
@@ -189,7 +189,7 @@ all keys in this table are optional.
 
 ## POST `/session`
 used for generating JWT tokens, if enabled. currently, cobalt only supports
-generating tokens when a [turnstile](run-an-instance.md#list-of-all-environment-variables) challenge solution
+generating tokens when a [turnstile](run-an-instance.md#list-of-environment-variables) challenge solution
 is submitted by the client.
 
 the turnstile challenge response is submitted via the `cf-turnstile-response` header.
